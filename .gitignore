@@ -1,0 +1,11 @@
+# Credentials - never commit
+secrets.h
+**/secrets.h
+
+# Build / editor
+build/
+.vscode/
+.idea/
+*.bin
+*.elf
+.DS_Store
