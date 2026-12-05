@@ -53,5 +53,3 @@ Telemetry is published to `v1/devices/me/telemetry` (port 1883, access token as 
 - Telegram uses `setInsecure()` (no certificate pinning).
 - Wi-Fi is required for Telegram/MQTT; SMS is the fallback.
 
-## License
-MIT
